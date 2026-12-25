@@ -1,0 +1,42 @@
+@model IEnumerable<ExamResult>
+@{
+    ViewData["Title"] = "Danh sách kết quả";
+}
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+    <h2>Danh sách kết quả thi</h2>
+    <div>
+        <a class="btn btn-primary" asp-action="Create">Thêm kết quả</a>
+        <a class="btn btn-success" asp-action="Export">Xuất Excel</a>
+        <a class="btn btn-outline-primary" asp-action="Import">Import Excel</a>
+    </div>
+</div>
+<form method="get" class="row g-2 mb-3">
+    <div class="col-md-6"><input class="form-control" name="keyword" value="@ViewBag.Keyword" placeholder="Tìm mã sinh viên, họ tên hoặc lớp..." /></div>
+    <div class="col-md-3">
+        <select class="form-select" name="result">
+            <option value="">-- Tất cả kết quả --</option>
+            <option value="Đạt" selected="@(ViewBag.ResultFilter as string == "Đạt")">Đạt</option>
+            <option value="Chưa đạt" selected="@(ViewBag.ResultFilter as string == "Chưa đạt")">Chưa đạt</option>
+        </select>
+    </div>
+    <div class="col-md-3"><button class="btn btn-secondary" type="submit">Tìm kiếm</button> <a class="btn btn-outline-secondary" asp-action="Index">Xóa lọc</a></div>
+</form>
+<div class="table-responsive">
+<table class="table table-bordered table-hover align-middle">
+<thead class="table-light"><tr><th>Mã SV</th><th>Họ tên</th><th>Lớp</th><th>Ngày thi</th><th>Lý thuyết</th><th>Thực hành</th><th>Điểm tổng</th><th>Kết quả</th><th style="min-width:160px">Thao tác</th></tr></thead>
+<tbody>
+@foreach (var x in Model)
+{
+<tr>
+<td>@x.StudentCode</td><td>@x.FullName</td><td>@x.ClassName</td><td>@x.ExamDate.ToString("dd/MM/yyyy")</td>
+<td>@x.TheoryScore.ToString("0.00")</td><td>@x.PracticeScore.ToString("0.00")</td><td><strong>@x.TotalScore.ToString("0.00")</strong></td>
+<td><span class="badge @(x.Result == "Đạt" ? "bg-success" : "bg-danger")">@x.Result</span></td>
+<td>
+<a asp-action="Details" asp-route-id="@x.Id">Xem</a> |
+<a asp-action="Edit" asp-route-id="@x.Id">Sửa</a> |
+<a class="text-danger" asp-action="Delete" asp-route-id="@x.Id">Xóa</a>
+</td>
+</tr>
+}
+@if (!Model.Any()) { <tr><td colspan="9" class="text-center">Không có dữ liệu phù hợp.</td></tr> }
+</tbody></table></div>

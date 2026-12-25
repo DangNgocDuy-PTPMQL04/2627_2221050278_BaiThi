@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "EJ0xnXSccGo=",
+  "success": false,
+  "projectFilePath": "D:\\Users\\Dang Duy\\Downloads\\QuanLyKetQuaThi_NET10\\QuanLyKetQuaThi\\QuanLyKetQuaThi.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1015",
+      "level": "Error",
+      "message": "The following PackageReference item(s) do not have a version specified: ClosedXML",
+      "projectPath": "D:\\Users\\Dang Duy\\Downloads\\QuanLyKetQuaThi_NET10\\QuanLyKetQuaThi\\QuanLyKetQuaThi.csproj",
+      "filePath": "D:\\Users\\Dang Duy\\Downloads\\QuanLyKetQuaThi_NET10\\QuanLyKetQuaThi\\QuanLyKetQuaThi.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

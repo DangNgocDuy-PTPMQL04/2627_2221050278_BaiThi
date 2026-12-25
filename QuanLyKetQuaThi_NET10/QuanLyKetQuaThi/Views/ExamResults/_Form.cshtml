@@ -1,0 +1,12 @@
+@model ExamResult
+<div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+<input type="hidden" asp-for="Id" />
+<div class="row g-3">
+    <div class="col-md-6"><label asp-for="StudentCode" class="form-label"></label><input asp-for="StudentCode" class="form-control" /><span asp-validation-for="StudentCode" class="text-danger"></span></div>
+    <div class="col-md-6"><label asp-for="FullName" class="form-label"></label><input asp-for="FullName" class="form-control" /><span asp-validation-for="FullName" class="text-danger"></span></div>
+    <div class="col-md-6"><label asp-for="ClassName" class="form-label"></label><input asp-for="ClassName" class="form-control" /></div>
+    <div class="col-md-6"><label asp-for="ExamDate" class="form-label"></label><input asp-for="ExamDate" type="date" class="form-control" /><span asp-validation-for="ExamDate" class="text-danger"></span></div>
+    <div class="col-md-6"><label asp-for="TheoryScore" class="form-label"></label><input asp-for="TheoryScore" type="number" min="0" max="10" step="0.01" class="form-control" /><span asp-validation-for="TheoryScore" class="text-danger"></span></div>
+    <div class="col-md-6"><label asp-for="PracticeScore" class="form-label"></label><input asp-for="PracticeScore" type="number" min="0" max="10" step="0.01" class="form-control" /><span asp-validation-for="PracticeScore" class="text-danger"></span></div>
+</div>
+<p class="form-text mt-3">Điểm tổng và kết quả Đạt/Chưa đạt được hệ thống tự động tính khi lưu.</p>

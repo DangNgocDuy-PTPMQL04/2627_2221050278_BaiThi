@@ -1,0 +1,11 @@
+@{ ViewData["Title"] = "Kết quả import"; var errors = ViewBag.Errors as List<string> ?? new List<string>(); }
+<h2>Kết quả nhập Excel</h2>
+<div class="alert alert-success">Đã nhập thành công <strong>@ViewBag.Imported</strong> dòng.</div>
+@if (errors.Count > 0)
+{
+    <div class="alert alert-warning"><strong>Các dòng không nhập được:</strong><ul class="mb-0">
+    @foreach (var error in errors) { <li>@error</li> }
+    </ul></div>
+}
+<a class="btn btn-primary" asp-action="Index">Đến danh sách kết quả</a>
+<a class="btn btn-outline-primary" asp-action="Import">Import file khác</a>

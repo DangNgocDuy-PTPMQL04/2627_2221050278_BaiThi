@@ -1,0 +1,9 @@
+@model ExamResult
+@{ ViewData["Title"] = "Thêm kết quả"; }
+<h2>Thêm kết quả thi</h2>
+<form asp-action="Create" method="post">
+    <partial name="_Form" model="Model" />
+    <button class="btn btn-primary mt-3" type="submit">Lưu kết quả</button>
+    <a class="btn btn-secondary mt-3" asp-action="Index">Quay lại</a>
+</form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }
