@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Users\\Dang Duy\\Downloads\\QuanLyKetQuaThi_NET10\\QuanLyKetQuaThi\\QuanLyKetQuaThi.csproj": {}
+    "C:\\Users\\Dang Duy\\source\\2627_2221050278_BaiThi\\QuanLyKetQuaThi_NET10\\QuanLyKetQuaThi\\QuanLyKetQuaThi.csproj": {}
   },
   "projects": {
-    "D:\\Users\\Dang Duy\\Downloads\\QuanLyKetQuaThi_NET10\\QuanLyKetQuaThi\\QuanLyKetQuaThi.csproj": {
+    "C:\\Users\\Dang Duy\\source\\2627_2221050278_BaiThi\\QuanLyKetQuaThi_NET10\\QuanLyKetQuaThi\\QuanLyKetQuaThi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Users\\Dang Duy\\Downloads\\QuanLyKetQuaThi_NET10\\QuanLyKetQuaThi\\QuanLyKetQuaThi.csproj",
+        "projectUniqueName": "C:\\Users\\Dang Duy\\source\\2627_2221050278_BaiThi\\QuanLyKetQuaThi_NET10\\QuanLyKetQuaThi\\QuanLyKetQuaThi.csproj",
         "projectName": "QuanLyKetQuaThi",
-        "projectPath": "D:\\Users\\Dang Duy\\Downloads\\QuanLyKetQuaThi_NET10\\QuanLyKetQuaThi\\QuanLyKetQuaThi.csproj",
+        "projectPath": "C:\\Users\\Dang Duy\\source\\2627_2221050278_BaiThi\\QuanLyKetQuaThi_NET10\\QuanLyKetQuaThi\\QuanLyKetQuaThi.csproj",
         "packagesPath": "C:\\Users\\Dang Duy\\.nuget\\packages\\",
-        "outputPath": "D:\\Users\\Dang Duy\\Downloads\\QuanLyKetQuaThi_NET10\\QuanLyKetQuaThi\\obj\\",
+        "outputPath": "C:\\Users\\Dang Duy\\source\\2627_2221050278_BaiThi\\QuanLyKetQuaThi_NET10\\QuanLyKetQuaThi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Dang Duy\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -48,7 +48,7 @@
           "dependencies": {
             "ClosedXML": {
               "target": "Package",
-              "version": "(, )"
+              "version": "[0.105.0, )"
             },
             "Microsoft.EntityFrameworkCore.Design": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
